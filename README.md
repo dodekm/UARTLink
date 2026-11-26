@@ -21,8 +21,9 @@ protocol and migration guide](docs/migration-guide.md)
 2. Open and upload the `UARTLinkServer` example. It uses the board's default
    `Serial` port at 250,000 baud and exposes a simulated measurement and
    setpoint on stream 1.
-3. Extract the release archive and set the MATLAB current folder to the
-   extracted repository root. Configure a supported Windows C++ compiler
+3. Extract the archive and set the MATLAB current folder to its `UARTLink`
+   directory. The host build requires MATLAB and Simulink on Windows.
+   Configure a supported Windows C++ compiler
    with `mex -setup C++` if needed, then build the host modules.
 
 ```matlab
