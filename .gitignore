@@ -1,0 +1,14 @@
+# Native and MATLAB build products
+/build/
+/matlab/*.mex*
+/matlab/*.obj
+/matlab/*.o
+
+# MATLAB-generated files
+*.asv
+*.slxc
+slprj/
+codegen/
+
+# Local application migration record
+/docs/release-audit.md

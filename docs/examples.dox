@@ -1,0 +1,8 @@
+/**
+ * @example UARTLinkServer.ino
+ * @brief Complete Arduino server example.
+ *
+ * Demonstrates ArduinoStream, ArduinoClock, RequestHandler, several logical
+ * streams, exact payload-size validation, sender timestamps, configurable
+ * transaction timeouts, bounded polling, and recoverable status handling.
+ */

@@ -1,0 +1,13 @@
+ COM_port = 4;
+    baudrate = 250000;
+    stream_id = 1;
+    read_timeout_ms = 1000;
+    write_timeout_ms = 1000;
+
+    link = uartlink.Connection( ...
+        COM_port, ...
+        baudrate, ...
+        ReadTimeoutMs=read_timeout_ms, ...
+        WriteTimeoutMs=write_timeout_ms);
+
+    Ts=0.05;

@@ -1,0 +1,34 @@
+/**
+ * @defgroup uartlink_api UARTLink C++ API
+ * @brief Public, allocation-free C++ interface for the legacy-compatible protocol.
+ */
+
+/**
+ * @defgroup uartlink_core Fundamental types and status reporting
+ * @ingroup uartlink_api
+ * @brief Shared types, limits, non-owning buffers, and strongly typed results.
+ */
+
+/**
+ * @defgroup uartlink_protocol Wire protocol
+ * @ingroup uartlink_api
+ * @brief Stable byte constants, metadata, checksum, and header codec.
+ */
+
+/**
+ * @defgroup uartlink_transport Transport abstractions
+ * @ingroup uartlink_api
+ * @brief Contracts implemented by byte streams and timestamp providers.
+ */
+
+/**
+ * @defgroup uartlink_endpoints Client and server endpoints
+ * @ingroup uartlink_api
+ * @brief Synchronous state machines for complete request/response transactions.
+ */
+
+/**
+ * @defgroup uartlink_platform Platform adapters
+ * @ingroup uartlink_api
+ * @brief Arduino and Win32 implementations of the abstract transport contracts.
+ */
